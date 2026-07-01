@@ -1,0 +1,8 @@
+if(instance_exists(Oplayer))
+{
+	for( var i = 0; i < global.hp; i++)
+	{
+		draw_sprite_ext(spr_heart, -1, 20 + (35 * i), 50, 2, 2, 0, c_white, 1);
+	}
+	
+}

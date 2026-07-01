@@ -1,0 +1,1 @@
+gold_collected = global.gold_collected;

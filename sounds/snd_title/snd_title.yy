@@ -1,0 +1,31 @@
+{
+  "$GMSound":"v2",
+  "%Name":"snd_title",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":1,
+  "compression":0,
+  "compressionQuality":4,
+  "ConfigValues":{
+    "Window":{
+      "audioGroupId":"{ \"name\":\"audiogroup_default\", \"path\":\"audiogroups/audiogroup_default\" }",
+    },
+  },
+  "conversionMode":0,
+  "duration":15.423855,
+  "exportDir":"",
+  "name":"snd_title",
+  "parent":{
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_title.wav",
+  "volume":1.0,
+}

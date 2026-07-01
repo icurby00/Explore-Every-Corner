@@ -1,0 +1,1 @@
+global.icesuit = true;
